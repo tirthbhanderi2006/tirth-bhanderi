@@ -69,7 +69,7 @@ export default function Home() {
                 <a href="#work" className="px-6 py-3 rounded-full bg-text text-bg font-medium hover:scale-105 transition-transform flex items-center gap-2">
                   View Work <ArrowUpRight size={18} />
                 </a>
-                <a href="/resume.pdf" target="_blank" className="px-6 py-3 rounded-full border border-border hover:bg-surface transition-colors flex items-center gap-2">
+                <a href="/tirth_resume.pdf" target="_blank" className="px-6 py-3 rounded-full border border-border hover:bg-surface transition-colors flex items-center gap-2">
                   Resume <Download size={18} />
                 </a>
               </motion.div>
