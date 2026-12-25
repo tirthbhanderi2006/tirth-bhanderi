@@ -10,7 +10,7 @@ export const profile = {
     {
       role: "Backend Engineering Intern",
       company: "DEZAI",
-      date: "June 2026 - Present",
+      date: "June 2026 - Oct 2026",
       description: "Developing highly scalable AI infrastructure. Designing async microservices with FastAPI and Spring Boot to serve high-throughput embedding generation and retrieval pipelines."
     },
     {
